@@ -49,6 +49,7 @@ android {
     }
     lint {
         abortOnError = false
+        disable += "MutableCollectionMutableState"
     }
 }
 
