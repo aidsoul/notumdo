@@ -1,0 +1,5 @@
+{
+  "name": "SavedDo",
+  "description": "Минималистичный менеджер задач с папками, умными списками, календарём и Markdown-файлами.",
+  "requestFramePermissions": []
+}
