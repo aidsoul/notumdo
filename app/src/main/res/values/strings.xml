@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">SavedDo</string>
+    <string name="app_name">NotumDo</string>
     <string name="widget_desc">Запланированные задачи</string>
     <string name="shortcut_new_task_short">Новая задача</string>
     <string name="shortcut_new_task_long">Создать новую задачу</string>

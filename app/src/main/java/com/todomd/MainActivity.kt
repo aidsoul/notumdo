@@ -41,7 +41,7 @@ import java.time.format.DateTimeFormatter
 import java.util.Locale
 
 /**
- * Главный экран SavedDo:
+ * Главный экран NotumDo:
  * - Папки («Все», «Работа», «Дом», «Хобби»)
  * - Умные карточки 2×2 («Запланировано», «Входящие», «Важное», «Завершено»)
  * - Пользовательские списки («МОИ СПИСКИ») с превью задач и цветными счётчиками
@@ -323,7 +323,7 @@ class MainActivity : Activity() {
             gravity = Gravity.CENTER_VERTICAL
             setPadding(dp(20), dp(12), dp(8), dp(6))
         }
-        headerTitleView = label("SavedDo", 26f, Pal.TEXT, bold = true).apply {
+        headerTitleView = label(getString(R.string.app_name), 26f, Pal.TEXT, bold = true).apply {
             letterSpacing = -0.02f
         }
         normalHeaderRow.addView(headerTitleView, LinearLayout.LayoutParams(0, WRAP, 1f))
@@ -482,7 +482,7 @@ class MainActivity : Activity() {
         }
     }
 
-    // ==================== TAB 0: HOME DASHBOARD (SavedDo) ====================
+    // ==================== TAB 0: HOME DASHBOARD (NotumDo) ====================
 
     private fun buildHomeTab(): ScrollView {
         val content = LinearLayout(this).apply {
@@ -1406,7 +1406,7 @@ class MainActivity : Activity() {
             background = circleBg(Pal.BLUE)
         }
         avatar.addView(
-            label("SD", 18f, Pal.TEXT, bold = true).apply { gravity = Gravity.CENTER },
+            label("ND", 18f, Pal.TEXT, bold = true).apply { gravity = Gravity.CENTER },
             FrameLayout.LayoutParams(MATCH, MATCH)
         )
         headerCard.addView(avatar, LinearLayout.LayoutParams(dp(52), dp(52)))
@@ -1415,7 +1415,7 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(14), 0, 0, 0)
         }
-        infoCol.addView(label("SavedDo", 19f, Pal.TEXT, bold = true))
+        infoCol.addView(label(getString(R.string.app_name), 19f, Pal.TEXT, bold = true))
         infoCol.addView(label("Локальный Markdown + AES-256 бэкап", 13f, Pal.DIM).apply {
             setPadding(0, dp(3), 0, 0)
         })
@@ -1584,7 +1584,7 @@ class MainActivity : Activity() {
     private fun selectBottomTab(tab: BottomTab, reloadNow: Boolean = true) {
         currentTab = tab
         headerTitleView.text = when (tab) {
-            BottomTab.HOME -> "SavedDo"
+            BottomTab.HOME -> getString(R.string.app_name)
             BottomTab.CALENDAR -> "Календарь"
             BottomTab.FILES -> "Файлы"
             BottomTab.PROFILE -> "Профиль"
